@@ -1,0 +1,12 @@
+{
+  "name": "pi-zero-esp32-screen",
+  "version": "1.0.0",
+  "description": "Development skill for the Orange Pi Zero 2W + ESP32-S3 (FNK0104) USB CDC peripheral platform. Covers serial protocol, display rendering with delta diffing, mic capture, sprite animation, firmware gotchas, and build/deploy workflow.",
+  "author": {
+    "name": "Willy Van Sickle",
+    "url": "https://github.com/WillyV3"
+  },
+  "repository": "https://github.com/WillyV3/pi-zero-esp32-screen",
+  "license": "MIT",
+  "keywords": ["esp32", "orange-pi", "usb-cdc", "tft-display", "voice-assistant", "hardware", "embedded"]
+}
